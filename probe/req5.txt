@@ -1,0 +1,5 @@
+EX https://api.mergify.com
+REQ GET /repos/drasogo-mg1-orga/mv-me/scheduled_freeze
+REQ GET /repos/drasogo-mg1-orgb/mv-me/scheduled_freeze
+REQ GET /repos/drasogo-mg1-orga/mv-me/merge-queue/status
+REQ GET /repos/drasogo-mg1-orgb/mv-me/merge-queue/status
