@@ -2,4 +2,11 @@ queue_rules:
   - name: default
     queue_conditions:
       - base = main
+    merge_conditions:
+      - check-success = never-green
     merge_method: merge
+conflict_resolvers:
+  - auto: true
+  - paths:
+      - "*.txt"
+    strategy: union
